@@ -1,5 +1,7 @@
 ## countpy: Python Package Metrics
 
+> **countpy.com is offline and this project is no longer maintained.** For import counts of Python packages on GitHub, use [recite/user](https://github.com/recite/user).
+
 Developers of open-source Python packages sometimes envy R developers for the simple perks they enjoy, like a reliable web service that gives a reasonable count of the total number of times an R package has been downloaded. To achieve the same, Python developers must launch a Google Query and wait for generally 30 or so seconds. 
 
 Then there are sore spots that are shared by both R and Python developers. Downloads are a shallow metric. Developers often want to know how often people writing Python scripts and packages use their package. We partly solve this latter problem for Python developers by pooling search results from Github.  And in doing so, give them one reasonable lower bound of the closest proxy to a citation in software---proof that people used a piece of software to do something.
